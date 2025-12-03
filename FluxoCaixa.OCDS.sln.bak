@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluxoCaixa.OCDS.Api", "FluxoCaixa.OCDS.Api.csproj", "{3779C629-F9F5-4E49-984C-12FE5A44EA8B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{00734A7F-6B30-40E0-BCE1-A0724A4C5862} = {00734A7F-6B30-40E0-BCE1-A0724A4C5862}
+		{19DCA9EC-38C0-49D8-A312-93DCC18F4514} = {19DCA9EC-38C0-49D8-A312-93DCC18F4514}
+		{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A} = {574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}
+		{A140F1E4-D01C-4C76-8788-37CDDF8829FA} = {A140F1E4-D01C-4C76-8788-37CDDF8829FA}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluxoCaixa.OCDS.Application", "..\FluxoCaixa.OCDS.Application\FluxoCaixa.OCDS.Application.csproj", "{00734A7F-6B30-40E0-BCE1-A0724A4C5862}"
+	ProjectSection(ProjectDependencies) = postProject
+		{19DCA9EC-38C0-49D8-A312-93DCC18F4514} = {19DCA9EC-38C0-49D8-A312-93DCC18F4514}
+		{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A} = {574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluxoCaixa.OCDS.Domain", "..\FluxoCaixa.OCDS.Domain\FluxoCaixa.OCDS.Domain.csproj", "{19DCA9EC-38C0-49D8-A312-93DCC18F4514}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluxoCaixa.OCDS.Infrastructure", "..\FluxoCaixa.Ocds.Infrastructure\FluxoCaixa.OCDS.Infrastructure.csproj", "{A140F1E4-D01C-4C76-8788-37CDDF8829FA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{19DCA9EC-38C0-49D8-A312-93DCC18F4514} = {19DCA9EC-38C0-49D8-A312-93DCC18F4514}
+		{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A} = {574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluxoCaixa.OCDS.Shared", "..\FluxoCaixa.Ocds.Shared\FluxoCaixa.OCDS.Shared.csproj", "{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3779C629-F9F5-4E49-984C-12FE5A44EA8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3779C629-F9F5-4E49-984C-12FE5A44EA8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3779C629-F9F5-4E49-984C-12FE5A44EA8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3779C629-F9F5-4E49-984C-12FE5A44EA8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00734A7F-6B30-40E0-BCE1-A0724A4C5862}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00734A7F-6B30-40E0-BCE1-A0724A4C5862}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00734A7F-6B30-40E0-BCE1-A0724A4C5862}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00734A7F-6B30-40E0-BCE1-A0724A4C5862}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19DCA9EC-38C0-49D8-A312-93DCC18F4514}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19DCA9EC-38C0-49D8-A312-93DCC18F4514}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19DCA9EC-38C0-49D8-A312-93DCC18F4514}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19DCA9EC-38C0-49D8-A312-93DCC18F4514}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A140F1E4-D01C-4C76-8788-37CDDF8829FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A140F1E4-D01C-4C76-8788-37CDDF8829FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A140F1E4-D01C-4C76-8788-37CDDF8829FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A140F1E4-D01C-4C76-8788-37CDDF8829FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{574316F8-8BCB-4E6C-BE9D-92AE6A5EAC5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
